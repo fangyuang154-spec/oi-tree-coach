@@ -1,0 +1,22 @@
+# Local build / audit / test reports (may contain local machine paths)
+oi-tree-coach-skill/*_report.json
+oi-tree-coach-skill/test_lookup_*.json
+oi-tree-coach-skill/drill_test.json
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# Compiled C++ binaries & local test data
+*.exe
+*.o
+*.out
+*.in
+duipai.bat
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

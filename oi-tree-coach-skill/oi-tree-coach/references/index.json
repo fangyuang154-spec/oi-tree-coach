@@ -1,0 +1,1127 @@
+{
+  "schema_version": "2.1",
+  "skill_name": "oi-tree-coach",
+  "anti_spoiler_rule": "Never read references/solutions/* until user explicitly sends 过关/解锁; when unlocked, read ONLY solution_lines [start, end] to save context.",
+  "summary": {
+    "core_count": 5,
+    "tree_count": 9,
+    "solution_count": 9,
+    "module_count": 9,
+    "problem_count": 57,
+    "flashcard_count": 68,
+    "quiz_count": 42
+  },
+  "active_recall_files": {
+    "flashcards": "references/flashcards.json",
+    "quizzes": "references/quizzes.json"
+  },
+  "core_files": [
+    {
+      "filename": "00_总目录与学练分离手册.md",
+      "title": "信奥 C++「学练分离」通法笔记 · 总目录与使用手册（2025 新大纲全覆盖版）",
+      "path": "references/core/00_总目录与学练分离手册.md"
+    },
+    {
+      "filename": "S1_考场实操与C++微观陷阱卡片.md",
+      "title": "S1｜信奥考场实操与 C++ 微观陷阱随身卡片",
+      "path": "references/core/S1_考场实操与C++微观陷阱卡片.md"
+    },
+    {
+      "filename": "全景知识地图_对标NOI2025大纲.md",
+      "title": "信奥（OI）全景知识点地图 · 对标 CCF《NOI 大纲（2025 年修订版）》",
+      "path": "references/core/全景知识地图_对标NOI2025大纲.md"
+    },
+    {
+      "filename": "真题树状拆解_总规划（NOIP与省选8棵大树）.md",
+      "title": "信奥「真题树状拆解」总规划（NOIP 与省选 8 棵核心大树 · 全套已备齐）",
+      "path": "references/core/真题树状拆解_总规划（NOIP与省选8棵大树）.md"
+    },
+    {
+      "filename": "高阶到基础_语法拆解与对比总表.md",
+      "title": "信奥高阶知识点 ↔ 底层基础语法：完整匹配与对比总表",
+      "path": "references/core/高阶到基础_语法拆解与对比总表.md"
+    }
+  ],
+  "modules": [
+    {
+      "module_id": "热身01",
+      "title": "01｜循环与数位拆解题型通法（电子版学习笔记）",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "problem_count": 9,
+      "root_problems": [],
+      "problem_ids": [
+        "B2078",
+        "P1307",
+        "B3685",
+        "B2028",
+        "B2082",
+        "B2081",
+        "P1179",
+        "P1980",
+        "P1217"
+      ]
+    },
+    {
+      "module_id": "树01",
+      "title": "树 01｜`P8865 [NOIP2022] 种花`：从 NOIP 真题一层层拆到 `for` 语句",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "problem_count": 8,
+      "root_problems": [
+        "P8865"
+      ],
+      "problem_ids": [
+        "B2089",
+        "P1427",
+        "B2097",
+        "B2101",
+        "P2670",
+        "P2241",
+        "P8218",
+        "P8865"
+      ]
+    },
+    {
+      "module_id": "树02",
+      "title": "树 02｜`P1083 [NOIP2012提高] 借教室`：从 NOIP 真题一层层拆到 `while` 与函数",
+      "tree_file": "references/trees/树02_NOIP2012借教室_树状拆解笔记.md",
+      "solution_file": "references/solutions/树02_精解与多解法思维拆解.md",
+      "problem_count": 5,
+      "root_problems": [
+        "P1083"
+      ],
+      "problem_ids": [
+        "P5740",
+        "P2367",
+        "P2249",
+        "P2678",
+        "P1083"
+      ]
+    },
+    {
+      "module_id": "树03",
+      "title": "树 03｜`P1514 [NOIP2010 提高组] 引水入城`：从提高组搜索与贪心真题拆到 `dx/dy` 与 `sort`",
+      "tree_file": "references/trees/树03_NOIP2010引水入城_树状拆解笔记.md",
+      "solution_file": "references/solutions/树03_精解与多解法思维拆解.md",
+      "problem_count": 6,
+      "root_problems": [
+        "P1514"
+      ],
+      "problem_ids": [
+        "P1093",
+        "P1803",
+        "P1596",
+        "P1443",
+        "P1434",
+        "P1514"
+      ]
+    },
+    {
+      "module_id": "树04",
+      "title": "树 04｜`P1972 [SDOI2009] HH的项链`：从省选真题一层层拆到 `x & -x` 与 `while` 指针",
+      "tree_file": "references/trees/树04_SDOI2009HH的项链_树状拆解笔记.md",
+      "solution_file": "references/solutions/树04_精解与多解法思维拆解.md",
+      "problem_count": 5,
+      "root_problems": [
+        "P1972"
+      ],
+      "problem_ids": [
+        "P1059",
+        "P1100",
+        "P3374",
+        "P1908",
+        "P1972"
+      ]
+    },
+    {
+      "module_id": "树05",
+      "title": "树 05｜`P1967 [NOIP2013 提高组] 货车运输`：从 NOIP 图论压轴题一层层拆到结构体排序与二维数组",
+      "tree_file": "references/trees/树05_NOIP2013货车运输_树状拆解笔记.md",
+      "solution_file": "references/solutions/树05_精解与多解法思维拆解.md",
+      "problem_count": 6,
+      "root_problems": [
+        "P1967"
+      ],
+      "problem_ids": [
+        "P1551",
+        "P3367",
+        "P3366",
+        "P3865",
+        "P3379",
+        "P1967"
+      ]
+    },
+    {
+      "module_id": "树06",
+      "title": "树 06｜`P1131 [ZJOI2007] 时态同步` 与 `P2831 [NOIP2016] 愤怒的小鸟`：从省选/NOIP 两大 DP 巅峰真题一层层拆到递归与位运算",
+      "tree_file": "references/trees/树06_ZJOI2007时态同步与NOIP2016愤怒的小鸟_树状拆解笔记.md",
+      "solution_file": "references/solutions/树06_精解与多解法思维拆解.md",
+      "problem_count": 6,
+      "root_problems": [
+        "P1131",
+        "P2831"
+      ],
+      "problem_ids": [
+        "P1216",
+        "P1048",
+        "P1352",
+        "P1896",
+        "P1131",
+        "P2831"
+      ]
+    },
+    {
+      "module_id": "树07",
+      "title": "树 07｜`P2272 [ZJOI2007] 最大半连通子图`：从省选强连通缩点一层层拆到邻接表、栈与队列",
+      "tree_file": "references/trees/树07_ZJOI2007最大半连通子图_树状拆解笔记.md",
+      "solution_file": "references/solutions/树07_精解与多解法思维拆解.md",
+      "problem_count": 4,
+      "root_problems": [
+        "P2272"
+      ],
+      "problem_ids": [
+        "P4017",
+        "P3387",
+        "P2341",
+        "P2272"
+      ]
+    },
+    {
+      "module_id": "树08",
+      "title": "树 08｜三树根省选封顶组合（`P7114` 字符串 + `P2486` 树剖 + `P3857` 线性基）：从封顶真题一层层拆到字符、移位与数组下标",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "problem_count": 8,
+      "root_problems": [
+        "P7114",
+        "P2486",
+        "P3857"
+      ],
+      "problem_ids": [
+        "P3370",
+        "P3375",
+        "P3372",
+        "P3384",
+        "P3812",
+        "P7114",
+        "P2486",
+        "P3857"
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "problem_id": "B2078",
+      "title": "含 k 个 3 的数",
+      "module_id": "热身01",
+      "order": 1,
+      "stage": "1",
+      "role": "母题 A",
+      "is_root": false,
+      "brief": "给定正整数 `m`（`1 < m <= 10^15`）和 `k`（`1 < k <= 15`），判断 `m` 是否恰好含有 `k` 个数字 `3`，输出 `YES` 或 `NO`。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        29,
+        103
+      ]
+    },
+    {
+      "problem_id": "P1307",
+      "title": "[NOIP2011 普及组] 数字反转",
+      "module_id": "热身01",
+      "order": 2,
+      "stage": "2",
+      "role": "母题 B",
+      "is_root": false,
+      "brief": "给定整数 `N`（`-10^9 <= N <= 10^9`），反转各位数字；负数符号保持在前，去掉反转后的高位前导零，`0` 输出 `0`。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        107,
+        204
+      ]
+    },
+    {
+      "problem_id": "B3685",
+      "title": "[语言月赛202212] 计算",
+      "module_id": "热身01",
+      "order": 3,
+      "stage": "3",
+      "role": "练习 1",
+      "is_root": false,
+      "brief": "给定一个 3 位整数 `n`，依次输出 `n` 的各位数字之和、各位数字之和的平方、各位数字之和的立方（空格分隔）。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        208,
+        278
+      ]
+    },
+    {
+      "problem_id": "B2028",
+      "title": "反向输出一个三位数",
+      "module_id": "热身01",
+      "order": 4,
+      "stage": "4",
+      "role": "练习 2",
+      "is_root": false,
+      "brief": "输入一个三位数，将其百位、十位、个位颠倒输出。**关键样例：`100` 输出 `001`（必须保留前导零！）**。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        282,
+        345
+      ]
+    },
+    {
+      "problem_id": "B2082",
+      "title": "数字统计",
+      "module_id": "热身01",
+      "order": 5,
+      "stage": "5",
+      "role": "练习 3",
+      "is_root": false,
+      "brief": "统计给定范围 `[L, R]` 内所有整数中，数字 `2` 一共出现了多少次。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        349,
+        438
+      ]
+    },
+    {
+      "problem_id": "B2081",
+      "title": "与 7 无关的数",
+      "module_id": "热身01",
+      "order": 6,
+      "stage": "6",
+      "role": "练习 4",
+      "is_root": false,
+      "brief": "求所有小于等于 `n`（`n < 100`）且与 `7` 无关的正整数的平方和。“与 7 相关”指能被 `7` 整除，或十进制某一位是 `7`。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        442,
+        549
+      ]
+    },
+    {
+      "problem_id": "P1179",
+      "title": "[NOIP2010 普及组] 数字统计",
+      "module_id": "热身01",
+      "order": 7,
+      "stage": "7",
+      "role": "验收 1",
+      "is_root": false,
+      "brief": "统计 `[L, R]`（`1 <= L <= R <= 100000`）中数字 `2` 出现的总次数。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        553,
+        636
+      ]
+    },
+    {
+      "problem_id": "P1980",
+      "title": "[NOIP2013 普及组] 计数问题",
+      "module_id": "热身01",
+      "order": 8,
+      "stage": "8",
+      "role": "验收 2",
+      "is_root": false,
+      "brief": "计算 `1` 到 `n`（`1 <= n <= 10^6`）的所有整数中，数字 `x`（`0 <= x <= 9`）一共出现了多少次。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        640,
+        742
+      ]
+    },
+    {
+      "problem_id": "P1217",
+      "title": "[USACO1.5] 回文质数",
+      "module_id": "热身01",
+      "order": 9,
+      "stage": "9",
+      "role": "视野题",
+      "is_root": false,
+      "brief": "输出闭区间 `[a, b]`（`5 <= a < b <= 10^8`）内所有的回文质数（既是回文数又是质数），从小到大每行一个。",
+      "tree_file": "references/trees/01_循环与数位拆解题型通法.md",
+      "solution_file": "references/solutions/01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        746,
+        853
+      ]
+    },
+    {
+      "problem_id": "B2089",
+      "title": "数组逆序重存放",
+      "module_id": "树01",
+      "order": 1,
+      "stage": "第 1 关",
+      "role": "`[L4-1]`",
+      "is_root": false,
+      "brief": "第一行输入 `n`（`1 < n <= 100`），第二行输入 `n` 个整数，逆序输出。",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        26,
+        120
+      ]
+    },
+    {
+      "problem_id": "P1427",
+      "title": "小鱼的数字游戏",
+      "module_id": "树01",
+      "order": 2,
+      "stage": "第 1 关",
+      "role": "`[L4-1]`",
+      "is_root": false,
+      "brief": "输入一串不定长整数（不超过 100 个），以 `0` 结束，倒序输出（不包含结尾的 `0`）。",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        124,
+        208
+      ]
+    },
+    {
+      "problem_id": "B2097",
+      "title": "最长平台",
+      "module_id": "树01",
+      "order": 3,
+      "stage": "第 2 关",
+      "role": "`[L4-2][L2-1]`",
+      "is_root": false,
+      "brief": "给定 `n` 个整数（`1 <= n <= 100`），求连续相同数字的最长段长度。",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        212,
+        293
+      ]
+    },
+    {
+      "problem_id": "B2101",
+      "title": "计算矩阵边缘元素之和",
+      "module_id": "树01",
+      "order": 4,
+      "stage": "第 3 关",
+      "role": "`[L4-3]`",
+      "is_root": false,
+      "brief": "给定 `m` 行 `n` 列矩阵（`1 <= m, n <= 100`），求第一行、最后一行、第一列、最后一列所有元素之和（不可重复加）。",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        297,
+        359
+      ]
+    },
+    {
+      "problem_id": "P2670",
+      "title": "[NOIP2015 普及组] 扫雷游戏",
+      "module_id": "树01",
+      "order": 5,
+      "stage": "第 3 关",
+      "role": "`[L4-3][L4-4]`",
+      "is_root": false,
+      "brief": "给定 `n × m` 网格（`1 <= n, m <= 100`），`*` 表示地雷，`?` 表示非雷格；输出时 `*` 保持不变，`?` 替换为周围 8 格地雷数量。",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        363,
+        482
+      ]
+    },
+    {
+      "problem_id": "P2241",
+      "title": "统计方形（数据加强版）",
+      "module_id": "树01",
+      "order": 6,
+      "stage": "第 4 关",
+      "role": "`[L1-A][L4-5]`",
+      "is_root": false,
+      "brief": "给定 `n × m` 棋盘（`1 <= n, m <= 5000`），输出包含的**正方形**总数和**长方形（不含正方形）**总数。",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        486,
+        565
+      ]
+    },
+    {
+      "problem_id": "P8218",
+      "title": "【深进1.例1】求区间和",
+      "module_id": "树01",
+      "order": 7,
+      "stage": "第 5 关",
+      "role": "`[L2-2]`",
+      "is_root": false,
+      "brief": "给定长度 `n` 的正整数序列（`n, m <= 10^5`，`a[i] <= 10^4`），回答 `m` 次区间 `[l, r]` 的元素和。",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        569,
+        644
+      ]
+    },
+    {
+      "problem_id": "P8865",
+      "title": "[NOIP2022] 种花",
+      "module_id": "树01",
+      "order": 8,
+      "stage": "第 6 关",
+      "role": "树根总攻",
+      "is_root": true,
+      "brief": "`T` 组测试，`n × m` 的 `0/1` 网格（`n, m <= 1000`），分别求合法 C 形、F 形方案数，乘 `c, f` 后模 `998244353`。",
+      "tree_file": "references/trees/树01_NOIP2022种花_树状拆解笔记.md",
+      "solution_file": "references/solutions/树01_精解与多解法思维拆解.md",
+      "solution_lines": [
+        648,
+        755
+      ]
+    },
+    {
+      "problem_id": "P5740",
+      "title": "【深基7.例9】最厉害的学生",
+      "module_id": "树02",
+      "order": 1,
+      "stage": "第 1 关",
+      "role": "① 结构体在线打擂台 ② 结构体数组 + 稳定排序 ③ 结构体自定义成员函数",
+      "is_root": false,
+      "brief": "给定 `N`（`1 <= N <= 1000`）个学生的姓名及语、数、英三科成绩（`0..150`），输出总分最高的学生（若总分并列，输出**最靠前**的那位）。",
+      "tree_file": "references/trees/树02_NOIP2012借教室_树状拆解笔记.md",
+      "solution_file": "references/solutions/树02_精解与多解法思维拆解.md",
+      "solution_lines": [
+        21,
+        89
+      ]
+    },
+    {
+      "problem_id": "P2367",
+      "title": "语文成绩",
+      "module_id": "树02",
+      "order": 2,
+      "stage": "第 2 关",
+      "role": "① 标准一维差分 `O(n+p)` ② 省原数组单数组差分 ③ 暴力对比（40 分 TLE 分析）",
+      "is_root": false,
+      "brief": "`n`（`<= 5 × 10^6`）个学生有初始成绩，`p`（`<= n`）次操作给区间 `[x, y]` 每人加 `z` 分，求最终全班**最低分**。",
+      "tree_file": "references/trees/树02_NOIP2012借教室_树状拆解笔记.md",
+      "solution_file": "references/solutions/树02_精解与多解法思维拆解.md",
+      "solution_lines": [
+        93,
+        145
+      ]
+    },
+    {
+      "problem_id": "P2249",
+      "title": "【深基13.例1】查找",
+      "module_id": "树02",
+      "order": 3,
+      "stage": "第 3 关",
+      "role": "① 手写二分模板 A（找最左） ② `std::lower_bound` 一行解决 ③ 离线哈希/桶映射对比",
+      "is_root": false,
+      "brief": "给定长度为 `n`（`<= 10^6`）的**单调不减**序列 `a[1..n]`，`m`（`<= 10^5`）次询问数字 `q` **第一次出现的位置（1-based）**，不存在输出 `-1`。",
+      "tree_file": "references/trees/树02_NOIP2012借教室_树状拆解笔记.md",
+      "solution_file": "references/solutions/树02_精解与多解法思维拆解.md",
+      "solution_lines": [
+        149,
+        233
+      ]
+    },
+    {
+      "problem_id": "P2678",
+      "title": "[NOIP2015 提高组] 跳石头",
+      "module_id": "树02",
+      "order": 4,
+      "stage": "第 4 关",
+      "role": "① 手写二分模板 B + 贪心 `check` ② 终点哨兵 `D[N+1]=L` 简洁写法 ③ 小数据暴力 DFS 对比",
+      "is_root": false,
+      "brief": "起点 `0` 到终点 `L`（`<= 10^9`）中间有 `N`（`<= 50000`）块石头，距离起点分别为 `D[1..N]`。最多移走 `M` 块石头，求移走后相邻两块石头**最短跳跃距离的最大值**。",
+      "tree_file": "references/trees/树02_NOIP2012借教室_树状拆解笔记.md",
+      "solution_file": "references/solutions/树02_精解与多解法思维拆解.md",
+      "solution_lines": [
+        237,
+        292
+      ]
+    },
+    {
+      "problem_id": "P1083",
+      "title": "[NOIP2012 提高组] 借教室",
+      "module_id": "树02",
+      "order": 5,
+      "stage": "第 5 关",
+      "role": "① 二分答案 + 差分 `O((n+m)log m)` ② 线段树区间减 + 查最小值 `O(m log n)` ③ 暴力拿部分分",
+      "is_root": true,
+      "brief": "`n` 天可用教室 `r[1..n]`，`m` 份订单 `(d, s, t)`（`n, m <= 10^6`），求第一份无法满足的订单编号，全能满足输出 `0`。",
+      "tree_file": "references/trees/树02_NOIP2012借教室_树状拆解笔记.md",
+      "solution_file": "references/solutions/树02_精解与多解法思维拆解.md",
+      "solution_lines": [
+        296,
+        357
+      ]
+    },
+    {
+      "problem_id": "P1093",
+      "title": "[NOIP2007 普及组] 奖学金",
+      "module_id": "树03",
+      "order": 1,
+      "stage": "第 1 关",
+      "role": "`[L4-4][L3-1]`",
+      "is_root": false,
+      "brief": "给出 `n` 名学生（`5 <= n <= 300`），学号依次为 `1..n`，每名学生有语文 `cn`、数学 `math`、英语 `eng` 三科成绩。先按总分从高到低排；总分相同按语文从高到低排；语文还相同按学号从小到大排。输出前 5 名的「学号 总分」。",
+      "tree_file": "references/trees/树03_NOIP2010引水入城_树状拆解笔记.md",
+      "solution_file": "references/solutions/树03_精解与多解法思维拆解.md",
+      "solution_lines": [
+        24,
+        177
+      ]
+    },
+    {
+      "problem_id": "P1803",
+      "title": "凌乱的yyy / 线段覆盖",
+      "module_id": "树03",
+      "order": 2,
+      "stage": "第 2 关",
+      "role": "`[L2-2][L4-6]`",
+      "is_root": false,
+      "brief": "有 `n` 个比赛（`1 <= n <= 10^6`），每个比赛时间 `[a_i, b_i]`（`0 <= a_i < b_i <= 10^6`）。同一时刻只能参加一个（前一个结束时刻等于后一个开始时刻**可以**衔接）。求最多能参加几个比赛。",
+      "tree_file": "references/trees/树03_NOIP2010引水入城_树状拆解笔记.md",
+      "solution_file": "references/solutions/树03_精解与多解法思维拆解.md",
+      "solution_lines": [
+        181,
+        358
+      ]
+    },
+    {
+      "problem_id": "P1596",
+      "title": "[USACO10OCT] Lake Counting S",
+      "module_id": "树03",
+      "order": 3,
+      "stage": "第 3 关",
+      "role": "`[L4-1][L4-2][L4-3]`",
+      "is_root": false,
+      "brief": "给出 `N × M` 网格（`1 <= N, M <= 100`），`'W'` 表示积水，`'.'` 表示旱地。上下左右及四个对角（共 **8 方向**）相邻的 `'W'` 视为同一个水坑。求水坑总数。",
+      "tree_file": "references/trees/树03_NOIP2010引水入城_树状拆解笔记.md",
+      "solution_file": "references/solutions/树03_精解与多解法思维拆解.md",
+      "solution_lines": [
+        362,
+        538
+      ]
+    },
+    {
+      "problem_id": "P1443",
+      "title": "马的遍历",
+      "module_id": "树03",
+      "order": 4,
+      "stage": "第 4 关",
+      "role": "`[L2-1][L4-2][L4-3]`",
+      "is_root": false,
+      "brief": "给出 `n × m` 棋盘（`1 <= n, m <= 400`）和马的初始位置 `(x, y)`，马走「日」字（8 方向）。输出马跳到每个格子的最少步数（到不了输出 `-1`），建议左对齐场宽 5 格输出。",
+      "tree_file": "references/trees/树03_NOIP2010引水入城_树状拆解笔记.md",
+      "solution_file": "references/solutions/树03_精解与多解法思维拆解.md",
+      "solution_lines": [
+        542,
+        705
+      ]
+    },
+    {
+      "problem_id": "P1434",
+      "title": "[SHOI2002] 滑雪",
+      "module_id": "树03",
+      "order": 5,
+      "stage": "第 5 关",
+      "role": "`[L1-B][L2-1][L4-5]`",
+      "is_root": false,
+      "brief": "给出 `R × C` 矩阵（`1 <= R, C <= 100`），每格有高度 `h[i][j]`。可向**上下左右**相邻且**高度严格更低**（`h[nx][ny] < h[x][y]`）的格子滑行。求最长滑坡的**点数**（单个点长度算 `1`）。",
+      "tree_file": "references/trees/树03_NOIP2010引水入城_树状拆解笔记.md",
+      "solution_file": "references/solutions/树03_精解与多解法思维拆解.md",
+      "solution_lines": [
+        709,
+        886
+      ]
+    },
+    {
+      "problem_id": "P1514",
+      "title": "[NOIP2010 提高组] 引水入城",
+      "module_id": "树03",
+      "order": 6,
+      "stage": "第 6 关",
+      "role": "树根总攻",
+      "is_root": true,
+      "brief": "`N × M` 城市矩阵（`1 <= N, M <= 500`），第 `1` 行建蓄水厂，水向四邻海拔严格更低处流。若第 `N` 行全覆盖，输出 `1` 和最少蓄水厂数；否则输出 `0` 和第 `N` 行未覆盖城市数。",
+      "tree_file": "references/trees/树03_NOIP2010引水入城_树状拆解笔记.md",
+      "solution_file": "references/solutions/树03_精解与多解法思维拆解.md",
+      "solution_lines": [
+        890,
+        1185
+      ]
+    },
+    {
+      "problem_id": "P1059",
+      "title": "[NOIP2006 普及组] 明明的随机数",
+      "module_id": "树04",
+      "order": 1,
+      "stage": "第 1 关",
+      "role": "`[L3-1][L4-2]`",
+      "is_root": false,
+      "brief": "给定 `N`（`1 <= N <= 100`）个范围在 `1..1000` 的正整数，要求去重并从小到大排序。第一行输出去重后的个数 `M`，第二行输出这 `M` 个数。",
+      "tree_file": "references/trees/树04_SDOI2009HH的项链_树状拆解笔记.md",
+      "solution_file": "references/solutions/树04_精解与多解法思维拆解.md",
+      "solution_lines": [
+        23,
+        159
+      ]
+    },
+    {
+      "problem_id": "P1100",
+      "title": "高低位交换",
+      "module_id": "树04",
+      "order": 2,
+      "stage": "第 2 关",
+      "role": "`[L4-1][L4-5]`",
+      "is_root": false,
+      "brief": "给出一个小于 `2^32` 的非负整数，将其 32 位二进制的前 16 位（高 16 位）与后 16 位（低 16 位）互换，输出得到的新十进制数。",
+      "tree_file": "references/trees/树04_SDOI2009HH的项链_树状拆解笔记.md",
+      "solution_file": "references/solutions/树04_精解与多解法思维拆解.md",
+      "solution_lines": [
+        163,
+        254
+      ]
+    },
+    {
+      "problem_id": "P3374",
+      "title": "【模板】树状数组 1",
+      "module_id": "树04",
+      "order": 3,
+      "stage": "第 3 关",
+      "role": "`[L2-1][L4-1][L4-4]`",
+      "is_root": false,
+      "brief": "给出长度 `n` 的序列（`1 <= n, m <= 5×10^5`），支持 `m` 次操作：",
+      "tree_file": "references/trees/树04_SDOI2009HH的项链_树状拆解笔记.md",
+      "solution_file": "references/solutions/树04_精解与多解法思维拆解.md",
+      "solution_lines": [
+        258,
+        436
+      ]
+    },
+    {
+      "problem_id": "P1908",
+      "title": "逆序对",
+      "module_id": "树04",
+      "order": 4,
+      "stage": "第 4 关",
+      "role": "`[L2-1][L3-2][L4-5]`",
+      "is_root": false,
+      "brief": "给出长度 `n` 的序列 `a[1..n]`（`1 <= n <= 5×10^5`，`1 <= a[i] <= 10^9`，**可能有重复元素**），求满足 `i < j` 且 `a[i] > a[j]`（严格大于！）的下标对数。",
+      "tree_file": "references/trees/树04_SDOI2009HH的项链_树状拆解笔记.md",
+      "solution_file": "references/solutions/树04_精解与多解法思维拆解.md",
+      "solution_lines": [
+        440,
+        602
+      ]
+    },
+    {
+      "problem_id": "P1972",
+      "title": "[SDOI2009] HH的项链",
+      "module_id": "树04",
+      "order": 5,
+      "stage": "第 5 关",
+      "role": "树根总攻",
+      "is_root": true,
+      "brief": "给出 `N` 个贝壳颜色 `a[1..N]`（`1 <= N, M <= 10^6`，`0 <= a[i] <= 10^6`），回答 `M` 次询问区间 `[l, r]` 内不同颜色的种类数。",
+      "tree_file": "references/trees/树04_SDOI2009HH的项链_树状拆解笔记.md",
+      "solution_file": "references/solutions/树04_精解与多解法思维拆解.md",
+      "solution_lines": [
+        606,
+        853
+      ]
+    },
+    {
+      "problem_id": "P1551",
+      "title": "亲戚",
+      "module_id": "树05",
+      "order": 1,
+      "stage": "第 1 关",
+      "role": "`[L2-1][L4-5]`",
+      "is_root": false,
+      "brief": "给定 `n` 个人、`m` 对亲戚关系、`p` 次询问（`n, m, p <= 5000`），每次问两人是否为亲戚，输出 `Yes` 或 `No`。",
+      "tree_file": "references/trees/树05_NOIP2013货车运输_树状拆解笔记.md",
+      "solution_file": "references/solutions/树05_精解与多解法思维拆解.md",
+      "solution_lines": [
+        24,
+        171
+      ]
+    },
+    {
+      "problem_id": "P3367",
+      "title": "【模板】并查集",
+      "module_id": "树05",
+      "order": 2,
+      "stage": "第 2 关",
+      "role": "`[L2-1][L4-6]`",
+      "is_root": false,
+      "brief": "`N <= 2 × 10^5` 个元素，`M <= 10^6` 次操作：`Z=1` 合并 `X, Y` 所在集合；`Z=2` 查询 `X, Y` 是否在同一集合，输出 `Y` 或 `N`。",
+      "tree_file": "references/trees/树05_NOIP2013货车运输_树状拆解笔记.md",
+      "solution_file": "references/solutions/树05_精解与多解法思维拆解.md",
+      "solution_lines": [
+        175,
+        332
+      ]
+    },
+    {
+      "problem_id": "P3366",
+      "title": "【模板】最小生成树",
+      "module_id": "树05",
+      "order": 3,
+      "stage": "第 3 关",
+      "role": "`[L1-A][L4-1]`",
+      "is_root": false,
+      "brief": "给定 `N <= 5000` 个点、`M <= 2 × 10^5` 条边的无向带权图（`Z_i <= 10^4`，可能有重边、自环，图可能不连通），求最小生成树边权总和；若图不连通输出 `orz`。",
+      "tree_file": "references/trees/树05_NOIP2013货车运输_树状拆解笔记.md",
+      "solution_file": "references/solutions/树05_精解与多解法思维拆解.md",
+      "solution_lines": [
+        336,
+        579
+      ]
+    },
+    {
+      "problem_id": "P3865",
+      "title": "【模板】ST 表 && RMQ 问题",
+      "module_id": "树05",
+      "order": 4,
+      "stage": "第 4 关",
+      "role": "`[L2-2][L4-3][L4-4]`",
+      "is_root": false,
+      "brief": "给定长度为 `N`（`N <= 10^5`）的静态序列和 `M`（`M <= 2 × 10^6`）次询问，每次求闭区间 `[l, r]` 内的最大值。",
+      "tree_file": "references/trees/树05_NOIP2013货车运输_树状拆解笔记.md",
+      "solution_file": "references/solutions/树05_精解与多解法思维拆解.md",
+      "solution_lines": [
+        583,
+        727
+      ]
+    },
+    {
+      "problem_id": "P3379",
+      "title": "【模板】最近公共祖先（LCA）",
+      "module_id": "树05",
+      "order": 5,
+      "stage": "第 5 关",
+      "role": "`[L1-B][L3-1][L4-2]`",
+      "is_root": false,
+      "brief": "给定一棵 `N` 个节点的有根树（根为 `S`，`N, M <= 5 × 10^5`），回答 `M` 次询问节点 `a, b` 的最近公共祖先。",
+      "tree_file": "references/trees/树05_NOIP2013货车运输_树状拆解笔记.md",
+      "solution_file": "references/solutions/树05_精解与多解法思维拆解.md",
+      "solution_lines": [
+        731,
+        996
+      ]
+    },
+    {
+      "problem_id": "P1967",
+      "title": "[NOIP2013 提高组] 货车运输",
+      "module_id": "树05",
+      "order": 6,
+      "stage": "第 6 关",
+      "role": "树根总攻",
+      "is_root": true,
+      "brief": "`n <= 10^4` 个点、`m <= 5 × 10^4` 条无向带权边（权值 `0 <= z <= 10^5`，原图可能不连通），`q <= 3 × 10^4` 次询问 `x → y` 所有路径中最小边权的最大值，不连通输出 `-1`。",
+      "tree_file": "references/trees/树05_NOIP2013货车运输_树状拆解笔记.md",
+      "solution_file": "references/solutions/树05_精解与多解法思维拆解.md",
+      "solution_lines": [
+        1000,
+        1275
+      ]
+    },
+    {
+      "problem_id": "P1216",
+      "title": "[IOI 1994 / USACO1.5] 数字三角形",
+      "module_id": "树06",
+      "order": 1,
+      "stage": "第 1 关",
+      "role": "`[L2-1]`",
+      "is_root": false,
+      "brief": "给定 `r` 行数字三角形（`1 <= r <= 1000`，元素在 `[0, 100]`），从顶端 `(1, 1)` 出发，每步只能走向正下方 `(i+1, j)` 或右下方 `(i+1, j+1)`，求走到底部的最大路径和。",
+      "tree_file": "references/trees/树06_ZJOI2007时态同步与NOIP2016愤怒的小鸟_树状拆解笔记.md",
+      "solution_file": "references/solutions/树06_精解与多解法思维拆解.md",
+      "solution_lines": [
+        24,
+        154
+      ]
+    },
+    {
+      "problem_id": "P1048",
+      "title": "[NOIP2005 普及组] 采药",
+      "module_id": "树06",
+      "order": 2,
+      "stage": "第 2 关",
+      "role": "`[L2-1]`",
+      "is_root": false,
+      "brief": "共有总时间 `T`（`1 <= T <= 1000`）和 `M` 株草药（`1 <= M <= 100`），第 `i` 株需耗时 `w[i]`、价值 `v[i]`，每株最多采 1 次，求最大总价值。",
+      "tree_file": "references/trees/树06_ZJOI2007时态同步与NOIP2016愤怒的小鸟_树状拆解笔记.md",
+      "solution_file": "references/solutions/树06_精解与多解法思维拆解.md",
+      "solution_lines": [
+        158,
+        259
+      ]
+    },
+    {
+      "problem_id": "P1352",
+      "title": "没有上司的舞会",
+      "module_id": "树06",
+      "order": 3,
+      "stage": "第 3 关",
+      "role": "`[L1-A][L4-1]`",
+      "is_root": false,
+      "brief": "一棵 `n` 个职员的树（`1 <= n <= 6000`），每人有快乐指数 `r[i]`（可为负 `-128..127`），给定 `n - 1` 条直接上下级关系 `l k`（`k` 是 `l` 的直接上司）。若某人参加舞会，则其直接上司不能参加。求舞会最大快乐指数总和。",
+      "tree_file": "references/trees/树06_ZJOI2007时态同步与NOIP2016愤怒的小鸟_树状拆解笔记.md",
+      "solution_file": "references/solutions/树06_精解与多解法思维拆解.md",
+      "solution_lines": [
+        263,
+        426
+      ]
+    },
+    {
+      "problem_id": "P1896",
+      "title": "[SCOI2005] 互不侵犯",
+      "module_id": "树06",
+      "order": 4,
+      "stage": "第 4 关",
+      "role": "`[L1-B][L4-2][L4-4]`",
+      "is_root": false,
+      "brief": "在 `N × N`（`1 <= N <= 9`）的棋盘上放 `K`（`0 <= K <= N^2`）个国王，要求任意两个国王不在 8 邻域（上下左右及四条斜对角）内相邻，求合法方案总数。",
+      "tree_file": "references/trees/树06_ZJOI2007时态同步与NOIP2016愤怒的小鸟_树状拆解笔记.md",
+      "solution_file": "references/solutions/树06_精解与多解法思维拆解.md",
+      "solution_lines": [
+        430,
+        652
+      ]
+    },
+    {
+      "problem_id": "P1131",
+      "title": "[ZJOI2007] 时态同步",
+      "module_id": "树06",
+      "order": 5,
+      "stage": "第 5 关",
+      "role": "树根 A 总攻",
+      "is_root": true,
+      "brief": "一棵 `N <= 5 × 10^5` 个点的带权无向树，根为 `S`，边权 `t <= 10^6`。只能增加边权，求最少增加多少总边权能使根到所有叶子的距离相等。",
+      "tree_file": "references/trees/树06_ZJOI2007时态同步与NOIP2016愤怒的小鸟_树状拆解笔记.md",
+      "solution_file": "references/solutions/树06_精解与多解法思维拆解.md",
+      "solution_lines": [
+        656,
+        792
+      ]
+    },
+    {
+      "problem_id": "P2831",
+      "title": "[NOIP2016 提高组] 愤怒的小鸟",
+      "module_id": "树06",
+      "order": 6,
+      "stage": "第 6 关",
+      "role": "树根 B 总攻",
+      "is_root": true,
+      "brief": "`T` 组测试，`n <= 18` 只小猪在第一象限 `(x_i, y_i)`，用过原点且开口向下（`a < 0`）的抛物线 $y = ax^2 + bx$ 击落所有小猪，求最少小鸟数。",
+      "tree_file": "references/trees/树06_ZJOI2007时态同步与NOIP2016愤怒的小鸟_树状拆解笔记.md",
+      "solution_file": "references/solutions/树06_精解与多解法思维拆解.md",
+      "solution_lines": [
+        796,
+        1032
+      ]
+    },
+    {
+      "problem_id": "P4017",
+      "title": "最大食物链计数",
+      "module_id": "树07",
+      "order": 1,
+      "stage": "第 1 关",
+      "role": "`[L2-3][L4-1..5]`",
+      "is_root": false,
+      "brief": "给定一个 $n$ 点 $m$ 边的食物网 DAG（$1 \\le n \\le 5000, 1 \\le m \\le 5 \\times 10^5$）。每行给出 `A B` 表示 `A` 被 `B` 吃（有向边 `A -> B`）。求从“生产者（入度为 `0`）”到“顶级捕食者（出度为 `0`）”的路径总数，对 `80112002` 取模。",
+      "tree_file": "references/trees/树07_ZJOI2007最大半连通子图_树状拆解笔记.md",
+      "solution_file": "references/solutions/树07_精解与多解法思维拆解.md",
+      "solution_lines": [
+        22,
+        198
+      ]
+    },
+    {
+      "problem_id": "P3387",
+      "title": "【模板】缩点",
+      "module_id": "树07",
+      "order": 2,
+      "stage": "第 2 关",
+      "role": "`[L1-A][L2-1..3]`",
+      "is_root": false,
+      "brief": "给定 $n$ 点 $m$ 边的有向图（$1 \\le n \\le 10^4, 1 \\le m \\le 10^5$），每个点有权值 $a_i \\ge 0$。找一条路径（点和边可重复经过，但每个点的权值**最多计入一次**），使经过的点权之和最大。",
+      "tree_file": "references/trees/树07_ZJOI2007最大半连通子图_树状拆解笔记.md",
+      "solution_file": "references/solutions/树07_精解与多解法思维拆解.md",
+      "solution_lines": [
+        202,
+        466
+      ]
+    },
+    {
+      "problem_id": "P2341",
+      "title": "[USACO03FALL / HAOI2006] 受欢迎的牛 G",
+      "module_id": "树07",
+      "order": 3,
+      "stage": "第 3 关",
+      "role": "`[L1-A][L2-1]`",
+      "is_root": false,
+      "brief": "$N$ 头牛（$1 \\le N \\le 10^4$），$M$ 条仰慕关系（$1 \\le M \\le 5 \\times 10^4$），`A B` 表示 `A` 觉得 `B` 受欢迎（仰慕可传递）。求有多少头“明星牛”被**所有其他牛**仰慕。",
+      "tree_file": "references/trees/树07_ZJOI2007最大半连通子图_树状拆解笔记.md",
+      "solution_file": "references/solutions/树07_精解与多解法思维拆解.md",
+      "solution_lines": [
+        470,
+        686
+      ]
+    },
+    {
+      "problem_id": "P2272",
+      "title": "[ZJOI2007] 最大半连通子图",
+      "module_id": "树07",
+      "order": 4,
+      "stage": "第 4 关",
+      "role": "树根总攻",
+      "is_root": true,
+      "brief": "给定 $N$ 点 $M$ 边有向图（$N \\le 10^5, M \\le 10^6$）及模数 $X$（$1 \\le X \\le 10^8$），求最大半连通子图点数 $K$ 及不同最大半连通子图个数 $C \\bmod X$。",
+      "tree_file": "references/trees/树07_ZJOI2007最大半连通子图_树状拆解笔记.md",
+      "solution_file": "references/solutions/树07_精解与多解法思维拆解.md",
+      "solution_lines": [
+        690,
+        925
+      ]
+    },
+    {
+      "problem_id": "P3370",
+      "title": "【模板】字符串哈希",
+      "module_id": "树08",
+      "order": 1,
+      "stage": "第 1 关",
+      "role": "`[L2-1][L4-2]`",
+      "is_root": false,
+      "brief": "给出 $N$ 个字符串（$1 \\le N \\le 10^4$，单串长 $\\le 1500$，含数字与大小写字母），输出不同字符串的个数。",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "solution_lines": [
+        26,
+        114
+      ]
+    },
+    {
+      "problem_id": "P3375",
+      "title": "【模板】KMP",
+      "module_id": "树08",
+      "order": 2,
+      "stage": "第 2 关",
+      "role": "`[L2-1][L4-1]`",
+      "is_root": false,
+      "brief": "给定文本串 $s_1$ 和模式串 $s_2$（$|s_1|, |s_2| \\le 10^6$），先每行输出 $s_2$ 在 $s_1$ 中所有出现的 **1-based 起点**，最后一行输出 $s_2$ 每个前缀的最长真 Border 长度 `nxt[1..|s2|]`。",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "solution_lines": [
+        118,
+        244
+      ]
+    },
+    {
+      "problem_id": "P3372",
+      "title": "【模板】线段树 1",
+      "module_id": "树08",
+      "order": 3,
+      "stage": "第 3 关",
+      "role": "`[L2-4][L3-2/3]`",
+      "is_root": false,
+      "brief": "长度 $n$ 的序列（$1 \\le n, m \\le 10^5$），支持 $m$ 次操作：`1 x y k` 给区间 `[x, y]` 全体加 `k`；`2 x y` 查询 `[x, y]` 区间和。全过程使用 `long long`。",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "solution_lines": [
+        248,
+        466
+      ]
+    },
+    {
+      "problem_id": "P3384",
+      "title": "【模板】重链剖分/树链剖分",
+      "module_id": "树08",
+      "order": 4,
+      "stage": "第 4 关",
+      "role": "`[L2-3][L2-4]`",
+      "is_root": false,
+      "brief": "$N$ 点有根树（根为 $R$，$N, M \\le 10^5$），模数 $P$。支持 4 种操作：① 路径 `x-y` 点权加 `z`；② 查路径 `x-y` 点权和 `% P`；③ 子树 `x` 全体加 `z`；④ 查子树 `x` 点权和 `% P`。",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "solution_lines": [
+        470,
+        745
+      ]
+    },
+    {
+      "problem_id": "P3812",
+      "title": "【模板】线性基",
+      "module_id": "树08",
+      "order": 5,
+      "stage": "第 5 关",
+      "role": "`[L2-5][L4-6]`",
+      "is_root": false,
+      "brief": "给定 $n$ 个非负整数（$1 \\le n \\le 50, 0 \\le a_i < 2^{50}$），任选若干个求最大异或和。",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "solution_lines": [
+        749,
+        897
+      ]
+    },
+    {
+      "problem_id": "P7114",
+      "title": "[NOIP2020] 字符串匹配",
+      "module_id": "树08",
+      "order": 6,
+      "stage": "第 6 关",
+      "role": "🌳 树根 A",
+      "is_root": true,
+      "brief": "$T \\le 5$ 组数据，小写串 $S$（$|S| \\le 2^{20}$），求 $S = (AB)^i C$ 满足 $A, B, C$ 非空、$i \\ge 1$、$F(A) \\le F(C)$ 的方案数（`long long`）。",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "solution_lines": [
+        901,
+        1068
+      ]
+    },
+    {
+      "problem_id": "P2486",
+      "title": "[SDOI2011] 染色",
+      "module_id": "树08",
+      "order": 7,
+      "stage": "第 7 关",
+      "role": "🌳 树根 B",
+      "is_root": true,
+      "brief": "$n$ 点树（$n, m \\le 10^5$），初始颜色 $c_i \\in [0, 10^9]$。`C a b c` 路径染色，`Q a b` 查路径连续颜色段数。",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "solution_lines": [
+        1072,
+        1254
+      ]
+    },
+    {
+      "problem_id": "P3857",
+      "title": "[TJOI2008] 彩灯",
+      "module_id": "树08",
+      "order": 8,
+      "stage": "第 8 关",
+      "role": "🌳 树根 C",
+      "is_root": true,
+      "brief": "$n$ 盏灯（初始全灭），$m$ 个开关（$1 \\le n, m \\le 50$）。每个开关给长度 $n$ 的 `'O'`/`'X'` 串，`'O'` 表示反转对应灯。求所有可达的不同亮灭状态总数 `% 2008`。",
+      "tree_file": "references/trees/树08_字符串树剖与线性基封顶_树状拆解笔记.md",
+      "solution_file": "references/solutions/树08_精解与多解法思维拆解.md",
+      "solution_lines": [
+        1258,
+        1351
+      ]
+    }
+  ]
+}
